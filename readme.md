@@ -1,6 +1,6 @@
 ### <font color=red size=5>遥祝各位老板：生意兴隆通四海，财源茂盛达三江</font>
 
-### <font color="red">官方交流群：👉︎👉︎👉︎ [咨询客服](https://ext.dcloud.net.cn/publisher/start-session?pluginId=27165) 👈︎👈︎👈︎</font>
+
 
 ## 手机扫码体验
 
@@ -13,6 +13,14 @@
 | 平台 | 体验地址 | 备注 |
 | --- | --- | --- |
 | 后台管理 | [点击前往体验](http://43.138.58.228:8080/) | 账号：test 密码：123456 | 
+
+
+## <font color=red size=5> 添加客服 微信：17600773483，qq：876637125 专属一对一服务
+
+## ❗❗❗ 项目价格 ❗❗❗
+| 项目 | 源码价格 | 源码+部署价格（包部署上架） |
+| --- | --- | --- |
+<font color='#21C373' size="5"> 小程序+app+管理后台   </font> | <font color='#21C373' size="5"> ￥10000  </font> | <font color='#21C373' size="5"> ￥12000  </font> | 
 
 ## 线上案例
 |微信小程序|微信小程序|appstore|
