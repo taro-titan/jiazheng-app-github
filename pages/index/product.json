@@ -1,0 +1,144 @@
+{
+    "code": 1,
+    "message": "请求成功",
+    "data": {
+        "pageNum": 1,
+        "pageSize": 10,
+        "total": 7,
+        "list": [
+            {
+                "id": 140,
+                "name": "日常保洁",
+                "coverUrl": "https://codesuccess.online/h5/jiazheng/images/2581706_thumb.jpg",
+                "icon": "https://codesuccess.online/h5/jiazheng/images/2581706_thumb.jpg",
+                "instructions": "日常保洁",
+                "specsList": [
+                    {
+                        "id": 310,
+                        "specsName": "日常保洁",
+                        "productId": 140,
+                        "price": 60.01,
+                        "priceType": 1,
+                        "sku": "1704870816614",
+                        "unit": null,
+                        "isDefault": 1
+                    }
+                ]
+            },
+            {
+                "id": 141,
+                "name": "深度保洁",
+                "coverUrl": "https://codesuccess.online/h5/jiazheng/images/2574804_thumb.jpg",
+                "icon": "https://codesuccess.online/h5/jiazheng/images/2574804_thumb.jpg",
+                "instructions": "卫生间高温深度保洁",
+                "specsList": [
+                    {
+                        "id": 311,
+                        "specsName": "卫生间高温深度保洁",
+                        "productId": 141,
+                        "price": 300.01,
+                        "priceType": 1,
+                        "sku": "1704871456767",
+                        "unit": null,
+                        "isDefault": 1
+                    }
+                ]
+            },
+            {
+                "id": 142,
+                "name": "家庭保洁",
+                "coverUrl": "https://codesuccess.online/h5/jiazheng/images/2574796_thumb.jpg",
+                "icon": "https://codesuccess.online/h5/jiazheng/images/2574796_thumb.jpg",
+                "instructions": "深度保洁+擦玻璃",
+                "specsList": [
+                    {
+                        "id": 312,
+                        "specsName": "深度保洁",
+                        "productId": 142,
+                        "price": 111.01,
+                        "priceType": 1,
+                        "sku": "1704871677711",
+                        "unit": null,
+                        "isDefault": 1
+                    }
+                ]
+            },
+            {
+                "id": 143,
+                "name": "开荒保洁（无家具）",
+                "coverUrl": "https://codesuccess.online/h5/jiazheng/images/kaihuang.png",
+                "icon": "https://codesuccess.online/h5/jiazheng/images/kaihuang.png",
+                "instructions": "自带工具",
+                "specsList": [
+                    {
+                        "id": 313,
+                        "specsName": "开荒保洁（无家具）",
+                        "productId": 143,
+                        "price": 110.01,
+                        "priceType": 1,
+                        "sku": "1704871764504",
+                        "unit": null,
+                        "isDefault": 1
+                    }
+                ]
+            },
+            {
+                "id": 144,
+                "name": "开荒保洁（有家具）",
+                "coverUrl": "https://codesuccess.online/h5/jiazheng/images/kaihuang1.png",
+                "icon": "https://codesuccess.online/h5/jiazheng/images/kaihuang1.png",
+                "instructions": "自带工具",
+                "specsList": [
+                    {
+                        "id": 314,
+                        "specsName": "非遗采耳",
+                        "productId": 144,
+                        "price": 1110.01,
+                        "priceType": 1,
+                        "sku": "1704871883939",
+                        "unit": null,
+                        "isDefault": 1
+                    }
+                ]
+            },
+            {
+                "id": 145,
+                "name": "洗衣机清洗",
+                "coverUrl": "https://codesuccess.online/h5/jiazheng/images/xiyiji.png",
+                "icon": "https://codesuccess.online/h5/jiazheng/images/xiyiji.png",
+                "instructions": "波轮，滚筒",
+                "specsList": [
+                    {
+                        "id": 315,
+                        "specsName": "洗衣机清洗",
+                        "productId": 145,
+                        "price": 100.01,
+                        "priceType": 1,
+                        "sku": "1704871975223",
+                        "unit": null,
+                        "isDefault": 1
+                    }
+                ]
+            },
+            {
+                "id": 152,
+                "name": "油烟机清洗",
+                "coverUrl": "https://codesuccess.online/h5/jiazheng/images/youyanji.png",
+                "icon": "https://codesuccess.online/h5/jiazheng/images/youyanji.png",
+                "instructions": "各种油烟机",
+                "specsList": [
+                    {
+                        "id": 322,
+                        "specsName": "油烟机清洗",
+                        "productId": 152,
+                        "price": 280.01,
+                        "priceType": 1,
+                        "sku": "1704875908054",
+                        "unit": null,
+                        "isDefault": 1
+                    }
+                ]
+            }
+        ]
+    }
+}

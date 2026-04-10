@@ -1,0 +1,28 @@
+{
+    "code": 1,
+    "message": "请求成功",
+    "data": {
+        "id": 140,
+        "name": "全屋大扫除",
+        "instructions": "深度清洗升级 全屋家电清洗+精细擦窗",
+        "description": "<p><img src=\"https://images.daojia.com/jz/clean/IntroResource/cf927aa92556f239a63e62288dcb2067.png?x-oss-process=image/auto-orient,0/format,webp\"><img src=\"https://images.daojia.com/jz/clean/IntroResource/1549a44fdbbf90d4fe54f0da92ce71f4.png?x-oss-process=image/auto-orient,0/format,webp\"></p>",
+        "state": 2,
+        "specsList": [
+            {
+                "id": 310,
+                "specsName": "全屋大扫除",
+                "productId": 140,
+                "price": 220.01,
+                "priceType": 1,
+                "sku": "1704870816614",
+                "unit": null,
+                "isDefault": 1
+            }
+        ],
+        "carousels": [
+            "https://codesuccess.online/h5/jiazheng/images/swiper.png",
+			"https://codesuccess.online/h5/jiazheng/images/kaihuang1.png"
+        ],
+        "chargingStandard": "https://images.daojia.com/jz/clean/IntroResource/1e2e9606afb790848c123cfac8c68762.png"
+    }
+}

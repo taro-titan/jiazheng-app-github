@@ -1,0 +1,89 @@
+{
+	"id": "aiCoding-djjz",
+	"displayName": "【家政预约系统】仿58到家 东郊到家 家政预约 按摩预约 美甲预约 台球预约 ",
+	"name": "仿58到家 东郊到家 美团 家政预约系统-全平台解决方案 iOS+Android+小程序+管理后台",
+	"version": "1.2.0",
+	"description": "到家服务。该应用通过手机定位功能，为用户提供附近的师傅信息。用户可以在应用中查看师傅的评价、价格、技能等信息，并通过应用进行预约服务。技师入驻认证一体解决。",
+	"keywords": [
+        "家政",
+        "到家",
+        "支付",
+        "预约",
+        "技师"
+    ],
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"engines": {
+		"HBuilderX": "^3.8.10"
+	},
+	"dcloudext": {
+		"type": "unicloud-template-project",
+		"contact": {
+			"qq": "876637125"
+		},
+		"declaration": {
+			"ads": "相册权限，保存图片到相册",
+			"data": "获取头像，制作个性头像",
+			"permissions": "可接入广告"
+		},
+		"npmurl": ""
+	},
+	"dependencies": {
+	  "axios": "^0.27.2"
+	},
+	"repository": "https://github.com/Tencent-RTC/TUIKit_uni-app",
+	"uni_modules": {
+		
+		"platforms": {
+			"cloud": {
+				"tcb": "n",
+                "aliyun": "y",
+                "alipay": "n"
+			},
+			"client": {
+				"Vue": {
+					"vue2": "y",
+					"vue3": "u"
+				},
+				"App": {
+                    "app-vue": "y",
+                    "app-nvue": "u",
+                    "app-uvue": "u",
+                    "app-harmony": "u"
+                },
+				"H5-mobile": {
+					"Safari": "u",
+					"Android Browser": "u",
+					"微信浏览器(Android)": "u",
+					"QQ浏览器(Android)": "u"
+				},
+				"H5-pc": {
+					"Chrome": "u",
+					"IE": "u",
+					"Edge": "u",
+					"Firefox": "u",
+					"Safari": "u"
+				},
+				"小程序": {
+					"微信": "y",
+					"阿里": "u",
+					"百度": "u",
+					"字节跳动": "u",
+					"QQ": "u",
+					"钉钉": "u",
+					"快手": "u",
+					"飞书": "u",
+					"京东": "u"
+				},
+				"快应用": {
+					"华为": "u",
+					"联盟": "u"
+				}
+			}
+		},
+		"extends": {
+			"sn": "XCTUXNRwgfs+wSgZoao9FJUJZRvze97Cze4/zCMpoYqZZRUgTU7RgPHJXjddLkYBTepzweRbaoFPPWXfAeH53FJ5lyYf67L8LrfL45b+R9EDsuocamo7WQKXYuJ27z8HfPQCJS1ZrJfktMxhHnXiot7ZWWysPnlan6A8GXK/iaH2mwvxVtMkk6GGTZeLj+PN6OFzzWPiCybGCcpPU0Tc2s4QuSI6lnjQcrjeeWwTl7ryUaqZuDNsn2u83rd1HQOn++4CwxH+6/sG/LnPs5+k9nNA46Aqd1j4MuGBLKil1Ro2CwoCvazIO7+Gd8VJncDSdzdrhWEi+WKUfz8h0q9L3Q=="
+		}
+	}
+}

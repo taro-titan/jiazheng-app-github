@@ -1,0 +1,191 @@
+{
+	"easycom": {
+		"^u-(.*)": "@/uni_modules/uview-ui/components/u-$1/u-$1.vue"
+	},
+	"pages": [{
+			"path": "pages/launchView/launchView",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/product/product",
+			"style": {
+				"navigationBarTitleText": "详情"
+			}
+		}, {
+			"path": "pages/set/set",
+			"style": {
+				"navigationBarTitleText": "设置"
+			}
+		},
+		{
+			"path": "pages/userinfo/userinfo",
+			"style": {
+				"navigationBarTitleText": "修改资料"
+			}
+		}, {
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/login/loginForAccountPassword",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/user/user",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/order/order",
+			"style": {
+				"navigationBarTitleText": "订单",
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/order/orderDetail",
+			"style": {
+				"navigationBarTitleText": "订单详情",
+				"navigationStyle": "default",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/order/cancleOrder",
+			"style": {
+				"navigationBarTitleText": "取消订单",
+				"navigationStyle": "default"
+			}
+		}, {
+			"path": "pages/address/address",
+			"style": {
+				"navigationBarTitleText": "常用地址",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/address/addressManage",
+			"style": {
+				"navigationBarTitleText": "地址管理"
+			}
+		},
+		 {
+			"path": "pages/category/category",
+			"style": {
+				"navigationBarTitleText": "分类",
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/articleView/articleView",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		},  {
+			"path": "pages/set/setPasswordView",
+			"style": {
+				"navigationBarTitleText": "设置登录密码",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/set/changePwdView",
+			"style": {
+				"navigationBarTitleText": "修改登录密码",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/set/resetPasswordView",
+			"style": {
+				"navigationBarTitleText": "设置登录密码",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/search/search",
+			"style": {
+				"navigationBarTitleText": "搜索",
+				"enablePullDownRefresh": false
+			}
+		},{
+			"path": "pages/search/searchResult",
+			"style": {
+				"navigationBarTitleText": "搜索结果",
+				"enablePullDownRefresh": true
+			}
+		},  {
+			"path": "pages/useAddress/useAddress",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/addNewTask/addNewTask",
+			"style": {
+				"navigationBarTitleText": "发布需求",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/addNewOrder/addNewOrder",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/order/creatAppraise",
+			"style": {
+				"navigationBarTitleText": "评价",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/order/shouhou",
+			"style": {
+				"navigationBarTitleText": "提交售后",
+				"enablePullDownRefresh": false
+			}
+		},  {
+			"path": "pages/evaluateList/evaluateList",
+			"style": {
+				"navigationBarTitleText": "用户评价",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/login/bindLogin",
+			"style": {
+				"navigationBarTitleText": "用户绑定",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}
+	    ,{
+            "path" : "pages/set/withdraw",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "账号注销",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+    ],
+
+	"requiredPrivateInfos":[
+		"getLocation"
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "西施到家",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#f8f8f8"
+	}
+}
